@@ -1,0 +1,2 @@
+Kill effects merged into KillEffect.java and wired into ZMod / EffectScreen.
+The original Effects.java is left in the tree as legacy code.

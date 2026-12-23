@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "de.zr1everse.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["LocalPlayerMixin", "ContainerScreenMixin", "ItemEntityRendererMixin", "HandItemMixin", "TotemPopMixin", "ItemEntityRenderStateMixin", "SlotLockMixin", "HotbarLockMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
